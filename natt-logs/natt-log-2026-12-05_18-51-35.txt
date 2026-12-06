@@ -1,0 +1,402 @@
+[18:51:35][PluginLoader][WARNING] Plugins directory not found.
+[18:51:35][ProcessManager][WARNING] Failed to read PIDs: pid-list.txt (No such file or directory)
+[18:51:35][NATTCore][INFO] NATT CORE initialization done
+Version: 1.7.0 
+Configuration path: https://gitlab.com/ap5vs/test-config/soap-web-service-config/-/raw/main/test-config-7.yaml?ref_type=heads
+Configuration loading mode: FROM URL
+[18:51:35][NATTCore][INFO] Working directory path: /home/iva/Desktop/vs_projects/soap-web-service
+[18:51:35][NATTCore][INFO] Start loading of the configuration file ...
+[18:51:37][NetworkIO][INFO] Yaml data has been loaded from network location (https://gitlab.com/ap5vs/test-config/soap-web-service-config/-/raw/main/test-config-7.yaml?ref_type=heads)
+[18:51:37][NATTCore][INFO] Configuration loading done
+[18:51:37][NATTCore][INFO] Start building test structure according to the configuration ...
+[18:51:37][NATTCore][INFO] Test structure ...
+[18:51:37][NATTCore][INFO] Test structure building done
+[18:51:37][NATTCore][INFO] Start test executing ...
+[18:51:38][TestReportGenerator][INFO] Extenet reports generated. Final report will be saved to file: test_report.html
+[18:51:38][NATTCore][INFO] Starts execution on the root keyword  ...
+[18:51:38][MessageBuffer][INFO] Message buffer created for module with name: default
+[18:51:38][ExternalProgramRunner][INFO] (default) Run external app with command: java -jar build/libs/book-web-service-0.1.0.jar
+[18:51:38][ProcessManager][INFO] New PID (846889) added to file
+[18:51:38][ProcessManager][INFO] PID (846889) removed from file
+[18:51:38][WaitUntilKw][INFO] Waiting for action. Actions count: 1, Time out: 40000 ms
+[18:51:38][ExternalProgramRunner][WARNING] (default) External application ends with error: 1
+[18:51:38][ExternalProgramRunner][WARNING] (default) Error message from external application: Error: Unable to access jarfile build/libs/book-web-service-0.1.0.jar
+
+[18:52:18][WaitUntilKw][WARNING] Timeout.. Action was not invoked!
+[18:52:18][MessageBuffer][INFO] Message buffer created for module with name: soap-tester
+[18:52:18][LocalHostIO][INFO] Text has been loaded from file (request/request_get_author.xml)
+[18:52:18][NATTContext][INFO] Data has been stored in to the variable 'tmp-get-author'. Data value: <soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+   xmlns:lib="http://example.com/book-web-service">
+   <soapenv:Header />
+   <soapenv:Body>
+      <lib:getAuthorRequest>
+         <lib:authorId>TMP_ID</lib:authorId>
+      </lib:getAuthorRequest>
+   </soapenv:Body>
+</soapenv:Envelope>
+
+[18:52:18][LocalHostIO][INFO] Text has been loaded from file (request/request_create_author.xml)
+[18:52:18][NATTContext][INFO] Data has been stored in to the variable 'tmp-create-author'. Data value: <soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+   xmlns:lib="http://example.com/book-web-service">
+   <soapenv:Header />
+   <soapenv:Body>
+      <lib:createAuthorRequest>
+         <lib:author>
+            <lib:id>TMP_ID</lib:id>
+            <lib:name>TMP_NAME</lib:name>
+            <lib:surname>TMP_SURNAME</lib:surname>
+         </lib:author>
+      </lib:createAuthorRequest>
+   </soapenv:Body>
+</soapenv:Envelope>
+
+[18:52:18][LocalHostIO][INFO] Text has been loaded from file (request/request_delete_author.xml)
+[18:52:18][NATTContext][INFO] Data has been stored in to the variable 'tmp-delete-author'. Data value: <soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+   xmlns:lib="http://example.com/book-web-service">
+   <soapenv:Header />
+   <soapenv:Body>
+      <lib:deleteAuthorRequest>
+         <lib:authorId>TMP_ID</lib:authorId>
+      </lib:deleteAuthorRequest>
+   </soapenv:Body>
+</soapenv:Envelope>
+
+[18:52:18][LocalHostIO][INFO] Text has been loaded from file (request/request_get_book.xml)
+[18:52:18][NATTContext][INFO] Data has been stored in to the variable 'tmp-get-book'. Data value: <soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+   xmlns:lib="http://example.com/book-web-service">
+   <soapenv:Header />
+   <soapenv:Body>
+      <lib:getBookRequest>
+         <lib:bookId>TMP_ID</lib:bookId>
+      </lib:getBookRequest>
+   </soapenv:Body>
+</soapenv:Envelope>
+
+[18:52:18][LocalHostIO][INFO] Text has been loaded from file (request/request_create_book.xml)
+[18:52:18][NATTContext][INFO] Data has been stored in to the variable 'tmp-create-book'. Data value: <soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+   xmlns:lib="http://example.com/book-web-service">
+   <soapenv:Header />
+   <soapenv:Body>
+      <lib:createBookRequest>
+         <lib:book>
+            <lib:id>TMP_ID</lib:id>
+            <lib:title>TMP_TITLE</lib:title>
+            <lib:authorID>TMP_AUTHOR_ID</lib:authorID>
+         </lib:book>
+      </lib:createBookRequest>
+   </soapenv:Body>
+</soapenv:Envelope>
+
+[18:52:18][LocalHostIO][INFO] Text has been loaded from file (request/request_update_book.xml)
+[18:52:18][NATTContext][INFO] Data has been stored in to the variable 'tmp-update-book'. Data value: <soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+   xmlns:lib="http://example.com/book-web-service">
+   <soapenv:Header />
+   <soapenv:Body>
+      <lib:updateBookRequest>
+         <lib:bookId>TMP_ID</lib:bookId>
+         <lib:book>
+            <lib:id>TMP_ID</lib:id>
+            <lib:title>TMP_TITLE</lib:title>
+            <lib:authorID>TMP_AUTHOR_ID</lib:authorID>
+         </lib:book>
+      </lib:updateBookRequest>
+   </soapenv:Body>
+</soapenv:Envelope>
+
+[18:52:18][LocalHostIO][INFO] Text has been loaded from file (request/request_delete_book.xml)
+[18:52:18][NATTContext][INFO] Data has been stored in to the variable 'tmp-delete-book'. Data value: <soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+   xmlns:lib="http://example.com/book-web-service">
+   <soapenv:Header />
+   <soapenv:Body>
+      <lib:deleteBookRequest>
+         <lib:bookId>TMP_ID</lib:bookId>
+      </lib:deleteBookRequest>
+   </soapenv:Body>
+</soapenv:Envelope>
+
+[18:52:18][TestSuiteKw][INFO] Test case 'Test vytvoření autora' starts executing now
+[18:52:18][NATTContext][INFO] Data has been stored in to the variable 'request'. Data value: <soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+   xmlns:lib="http://example.com/book-web-service">
+   <soapenv:Header />
+   <soapenv:Body>
+      <lib:createAuthorRequest>
+         <lib:author>
+            <lib:id>0</lib:id>
+            <lib:name>George</lib:name>
+            <lib:surname>Orwell</lib:surname>
+         </lib:author>
+      </lib:createAuthorRequest>
+   </soapenv:Body>
+</soapenv:Envelope>
+
+[18:52:18][SOAPTester][INFO] (soap-tester) Sending a request on URL: http://localhost:8080/ws
+[18:52:18][SOAPTester][WARNING] (soap-tester) Failed to send request: Connect to localhost:8080 [localhost/127.0.0.1] failed: Connection refused (connect failed)
+[18:52:18][NATTContext][INFO] Data has been stored in to the variable 'id'. Data value: 
+[18:52:18][NATTContext][INFO] Data has been stored in to the variable 'request'. Data value: <soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+   xmlns:lib="http://example.com/book-web-service">
+   <soapenv:Header />
+   <soapenv:Body>
+      <lib:getAuthorRequest>
+         <lib:authorId></lib:authorId>
+      </lib:getAuthorRequest>
+   </soapenv:Body>
+</soapenv:Envelope>
+
+[18:52:18][SOAPTester][INFO] (soap-tester) Sending a request on URL: http://localhost:8080/ws
+[18:52:18][SOAPTester][WARNING] (soap-tester) Failed to send request: Connect to localhost:8080 [localhost/127.0.0.1] failed: Connection refused (connect failed)
+[18:52:18][AssertJsonKw][WARNING] Assertion failed. Variable 'soap-tester-last-msg' not found!
+[18:52:18][TestSuiteKw][ERROR] Test suite 'Testování správy autorů' - Test case 'Test vytvoření autora' failed
+[18:52:18][MessageBuffer][INFO] Message buffer cleared
+[18:52:19][TestSuiteKw][INFO] Test case 'Test vytvoření autora s neplatnými údaji' starts executing now
+[18:52:19][NATTContext][INFO] Data has been stored in to the variable 'request'. Data value: <soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+   xmlns:lib="http://example.com/book-web-service">
+   <soapenv:Header />
+   <soapenv:Body>
+      <lib:createAuthorRequest>
+         <lib:author>
+            <lib:id>0</lib:id>
+            <lib:name>Invalid name</lib:name>
+            <lib:surname>Surname</lib:surname>
+         </lib:author>
+      </lib:createAuthorRequest>
+   </soapenv:Body>
+</soapenv:Envelope>
+
+[18:52:19][SOAPTester][INFO] (soap-tester) Sending a request on URL: http://localhost:8080/ws
+[18:52:19][SOAPTester][WARNING] (soap-tester) Failed to send request: Connect to localhost:8080 [localhost/127.0.0.1] failed: Connection refused (connect failed)
+[18:52:19][AssertEqualsKw][WARNING] Assertion failed. Variable 'soap-tester-last-msg' not found!
+[18:52:19][TestSuiteKw][ERROR] Test suite 'Testování správy autorů' - Test case 'Test vytvoření autora s neplatnými údaji' failed
+[18:52:19][MessageBuffer][INFO] Message buffer cleared
+[18:52:20][TestSuiteKw][INFO] Test case 'Test odstranění autora' starts executing now
+[18:52:20][NATTContext][INFO] Data has been stored in to the variable 'request'. Data value: <soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+   xmlns:lib="http://example.com/book-web-service">
+   <soapenv:Header />
+   <soapenv:Body>
+      <lib:createAuthorRequest>
+         <lib:author>
+            <lib:id>0</lib:id>
+            <lib:name>Ernest</lib:name>
+            <lib:surname>Hemingway</lib:surname>
+         </lib:author>
+      </lib:createAuthorRequest>
+   </soapenv:Body>
+</soapenv:Envelope>
+
+[18:52:20][SOAPTester][INFO] (soap-tester) Sending a request on URL: http://localhost:8080/ws
+[18:52:20][SOAPTester][WARNING] (soap-tester) Failed to send request: Connect to localhost:8080 [localhost/127.0.0.1] failed: Connection refused (connect failed)
+[18:52:20][NATTContext][INFO] Data has been stored in to the variable 'id'. Data value: 
+[18:52:20][NATTContext][INFO] Data has been stored in to the variable 'request'. Data value: <soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+   xmlns:lib="http://example.com/book-web-service">
+   <soapenv:Header />
+   <soapenv:Body>
+      <lib:deleteAuthorRequest>
+         <lib:authorId></lib:authorId>
+      </lib:deleteAuthorRequest>
+   </soapenv:Body>
+</soapenv:Envelope>
+
+[18:52:20][SOAPTester][INFO] (soap-tester) Sending a request on URL: http://localhost:8080/ws
+[18:52:20][SOAPTester][WARNING] (soap-tester) Failed to send request: Connect to localhost:8080 [localhost/127.0.0.1] failed: Connection refused (connect failed)
+[18:52:20][NATTContext][INFO] Data has been stored in to the variable 'request'. Data value: <soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+   xmlns:lib="http://example.com/book-web-service">
+   <soapenv:Header />
+   <soapenv:Body>
+      <lib:getAuthorRequest>
+         <lib:authorId></lib:authorId>
+      </lib:getAuthorRequest>
+   </soapenv:Body>
+</soapenv:Envelope>
+
+[18:52:20][SOAPTester][INFO] (soap-tester) Sending a request on URL: http://localhost:8080/ws
+[18:52:20][SOAPTester][WARNING] (soap-tester) Failed to send request: Connect to localhost:8080 [localhost/127.0.0.1] failed: Connection refused (connect failed)
+[18:52:20][AssertEqualsKw][WARNING] Assertion failed. Variable 'soap-tester-last-msg' not found!
+[18:52:20][TestSuiteKw][ERROR] Test suite 'Testování správy autorů' - Test case 'Test odstranění autora' failed
+[18:52:20][MessageBuffer][INFO] Message buffer cleared
+[18:52:20][MessageBuffer][INFO] Message buffer cleared
+[18:52:20][NATTContext][INFO] Data has been stored in to the variable 'request'. Data value: <soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+   xmlns:lib="http://example.com/book-web-service">
+   <soapenv:Header />
+   <soapenv:Body>
+      <lib:createAuthorRequest>
+         <lib:author>
+            <lib:id>0</lib:id>
+            <lib:name>George</lib:name>
+            <lib:surname>Orwell</lib:surname>
+         </lib:author>
+      </lib:createAuthorRequest>
+   </soapenv:Body>
+</soapenv:Envelope>
+
+[18:52:20][SOAPTester][INFO] (soap-tester) Sending a request on URL: http://localhost:8080/ws
+[18:52:20][SOAPTester][WARNING] (soap-tester) Failed to send request: Connect to localhost:8080 [localhost/127.0.0.1] failed: Connection refused (connect failed)
+[18:52:20][NATTContext][INFO] Data has been stored in to the variable 'id-author'. Data value: 
+[18:52:20][TestSuiteKw][INFO] Test case 'Test vytvoření knihy' starts executing now
+[18:52:20][NATTContext][INFO] Data has been stored in to the variable 'request'. Data value: <soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+   xmlns:lib="http://example.com/book-web-service">
+   <soapenv:Header />
+   <soapenv:Body>
+      <lib:createBookRequest>
+         <lib:book>
+            <lib:id>0</lib:id>
+            <lib:title>Animal Farm</lib:title>
+            <lib:authorID></lib:authorID>
+         </lib:book>
+      </lib:createBookRequest>
+   </soapenv:Body>
+</soapenv:Envelope>
+
+[18:52:20][SOAPTester][INFO] (soap-tester) Sending a request on URL: http://localhost:8080/ws
+[18:52:20][SOAPTester][WARNING] (soap-tester) Failed to send request: Connect to localhost:8080 [localhost/127.0.0.1] failed: Connection refused (connect failed)
+[18:52:20][NATTContext][INFO] Data has been stored in to the variable 'id-book'. Data value: 
+[18:52:20][NATTContext][INFO] Data has been stored in to the variable 'request'. Data value: <soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+   xmlns:lib="http://example.com/book-web-service">
+   <soapenv:Header />
+   <soapenv:Body>
+      <lib:getBookRequest>
+         <lib:bookId></lib:bookId>
+      </lib:getBookRequest>
+   </soapenv:Body>
+</soapenv:Envelope>
+
+[18:52:20][SOAPTester][INFO] (soap-tester) Sending a request on URL: http://localhost:8080/ws
+[18:52:20][SOAPTester][WARNING] (soap-tester) Failed to send request: Connect to localhost:8080 [localhost/127.0.0.1] failed: Connection refused (connect failed)
+[18:52:20][AssertJsonKw][WARNING] Assertion failed. Variable 'soap-tester-last-msg' not found!
+[18:52:20][TestSuiteKw][ERROR] Test suite 'Testování správy knih' - Test case 'Test vytvoření knihy' failed
+[18:52:21][MessageBuffer][INFO] Message buffer cleared
+[18:52:21][TestSuiteKw][INFO] Test case 'Test vytvoření knihy s neplatným údajem' starts executing now
+[18:52:21][NATTContext][INFO] Data has been stored in to the variable 'request'. Data value: <soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+   xmlns:lib="http://example.com/book-web-service">
+   <soapenv:Header />
+   <soapenv:Body>
+      <lib:createBookRequest>
+         <lib:book>
+            <lib:id>0</lib:id>
+            <lib:title></lib:title>
+            <lib:authorID></lib:authorID>
+         </lib:book>
+      </lib:createBookRequest>
+   </soapenv:Body>
+</soapenv:Envelope>
+
+[18:52:21][SOAPTester][INFO] (soap-tester) Sending a request on URL: http://localhost:8080/ws
+[18:52:21][SOAPTester][WARNING] (soap-tester) Failed to send request: Connect to localhost:8080 [localhost/127.0.0.1] failed: Connection refused (connect failed)
+[18:52:21][AssertEqualsKw][WARNING] Assertion failed. Variable 'soap-tester-last-msg' not found!
+[18:52:21][TestSuiteKw][ERROR] Test suite 'Testování správy knih' - Test case 'Test vytvoření knihy s neplatným údajem' failed
+[18:52:21][MessageBuffer][INFO] Message buffer cleared
+[18:52:22][TestSuiteKw][INFO] Test case 'Test změny dat knihy' starts executing now
+[18:52:22][NATTContext][INFO] Data has been stored in to the variable 'request'. Data value: <soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+   xmlns:lib="http://example.com/book-web-service">
+   <soapenv:Header />
+   <soapenv:Body>
+      <lib:createBookRequest>
+         <lib:book>
+            <lib:id>0</lib:id>
+            <lib:title>1984</lib:title>
+            <lib:authorID></lib:authorID>
+         </lib:book>
+      </lib:createBookRequest>
+   </soapenv:Body>
+</soapenv:Envelope>
+
+[18:52:22][SOAPTester][INFO] (soap-tester) Sending a request on URL: http://localhost:8080/ws
+[18:52:22][SOAPTester][WARNING] (soap-tester) Failed to send request: Connect to localhost:8080 [localhost/127.0.0.1] failed: Connection refused (connect failed)
+[18:52:22][NATTContext][INFO] Data has been stored in to the variable 'id-book'. Data value: 
+[18:52:22][NATTContext][INFO] Data has been stored in to the variable 'request'. Data value: <soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+   xmlns:lib="http://example.com/book-web-service">
+   <soapenv:Header />
+   <soapenv:Body>
+      <lib:updateBookRequest>
+         <lib:bookId></lib:bookId>
+         <lib:book>
+            <lib:id></lib:id>
+            <lib:title>The Road to Wigan Pier</lib:title>
+            <lib:authorID></lib:authorID>
+         </lib:book>
+      </lib:updateBookRequest>
+   </soapenv:Body>
+</soapenv:Envelope>
+
+[18:52:22][SOAPTester][INFO] (soap-tester) Sending a request on URL: http://localhost:8080/ws
+[18:52:22][SOAPTester][WARNING] (soap-tester) Failed to send request: Connect to localhost:8080 [localhost/127.0.0.1] failed: Connection refused (connect failed)
+[18:52:22][NATTContext][INFO] Data has been stored in to the variable 'request'. Data value: <soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+   xmlns:lib="http://example.com/book-web-service">
+   <soapenv:Header />
+   <soapenv:Body>
+      <lib:getBookRequest>
+         <lib:bookId></lib:bookId>
+      </lib:getBookRequest>
+   </soapenv:Body>
+</soapenv:Envelope>
+
+[18:52:22][SOAPTester][INFO] (soap-tester) Sending a request on URL: http://localhost:8080/ws
+[18:52:22][SOAPTester][WARNING] (soap-tester) Failed to send request: Connect to localhost:8080 [localhost/127.0.0.1] failed: Connection refused (connect failed)
+[18:52:22][AssertJsonKw][WARNING] Assertion failed. Variable 'soap-tester-last-msg' not found!
+[18:52:22][TestSuiteKw][ERROR] Test suite 'Testování správy knih' - Test case 'Test změny dat knihy' failed
+[18:52:22][MessageBuffer][INFO] Message buffer cleared
+[18:52:22][TestSuiteKw][INFO] Test case 'Test odstranění knihy' starts executing now
+[18:52:22][NATTContext][INFO] Data has been stored in to the variable 'request'. Data value: <soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+   xmlns:lib="http://example.com/book-web-service">
+   <soapenv:Header />
+   <soapenv:Body>
+      <lib:createBookRequest>
+         <lib:book>
+            <lib:id>0</lib:id>
+            <lib:title>Down and Out in Paris and London</lib:title>
+            <lib:authorID></lib:authorID>
+         </lib:book>
+      </lib:createBookRequest>
+   </soapenv:Body>
+</soapenv:Envelope>
+
+[18:52:22][SOAPTester][INFO] (soap-tester) Sending a request on URL: http://localhost:8080/ws
+[18:52:22][SOAPTester][WARNING] (soap-tester) Failed to send request: Connect to localhost:8080 [localhost/127.0.0.1] failed: Connection refused (connect failed)
+[18:52:22][NATTContext][INFO] Data has been stored in to the variable 'id-book'. Data value: 
+[18:52:22][NATTContext][INFO] Data has been stored in to the variable 'request'. Data value: <soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+   xmlns:lib="http://example.com/book-web-service">
+   <soapenv:Header />
+   <soapenv:Body>
+      <lib:getBookRequest>
+         <lib:bookId></lib:bookId>
+      </lib:getBookRequest>
+   </soapenv:Body>
+</soapenv:Envelope>
+
+[18:52:22][SOAPTester][INFO] (soap-tester) Sending a request on URL: http://localhost:8080/ws
+[18:52:22][SOAPTester][WARNING] (soap-tester) Failed to send request: Connect to localhost:8080 [localhost/127.0.0.1] failed: Connection refused (connect failed)
+[18:52:22][AssertJsonKw][WARNING] Assertion failed. Variable 'soap-tester-last-msg' not found!
+[18:52:22][NATTContext][INFO] Data has been stored in to the variable 'request'. Data value: <soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+   xmlns:lib="http://example.com/book-web-service">
+   <soapenv:Header />
+   <soapenv:Body>
+      <lib:deleteBookRequest>
+         <lib:bookId></lib:bookId>
+      </lib:deleteBookRequest>
+   </soapenv:Body>
+</soapenv:Envelope>
+
+[18:52:22][SOAPTester][INFO] (soap-tester) Sending a request on URL: http://localhost:8080/ws
+[18:52:22][SOAPTester][WARNING] (soap-tester) Failed to send request: Connect to localhost:8080 [localhost/127.0.0.1] failed: Connection refused (connect failed)
+[18:52:22][NATTContext][INFO] Data has been stored in to the variable 'request'. Data value: <soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+   xmlns:lib="http://example.com/book-web-service">
+   <soapenv:Header />
+   <soapenv:Body>
+      <lib:getBookRequest>
+         <lib:bookId></lib:bookId>
+      </lib:getBookRequest>
+   </soapenv:Body>
+</soapenv:Envelope>
+
+[18:52:22][SOAPTester][INFO] (soap-tester) Sending a request on URL: http://localhost:8080/ws
+[18:52:22][SOAPTester][WARNING] (soap-tester) Failed to send request: Connect to localhost:8080 [localhost/127.0.0.1] failed: Connection refused (connect failed)
+[18:52:22][AssertEqualsKw][WARNING] Assertion failed. Variable 'soap-tester-last-msg' not found!
+[18:52:22][TestSuiteKw][ERROR] Test suite 'Testování správy knih' - Test case 'Test odstranění knihy' failed
+[18:52:23][MessageBuffer][INFO] Message buffer cleared
+[18:52:23][MessageBuffer][INFO] Message buffer cleared
+[18:52:23][MessageBuffer][INFO] Message buffer cleared
+[18:52:23][SOAPTester][INFO] (soap-tester) SOAP tester [soap-tester] terminated
+[18:52:23][NATTCore][INFO] Test executing finished
+[18:52:23][NATTCore][INFO] Start generating test report
+[18:52:24][TestReportGenerator][INFO] Report saved to file
+[18:52:24][NATTCore][WARNING] Failed test cases: "Test root initialization", "Test suite 'Testování správy knih' initialization", "Test vytvoření autora", "Test vytvoření autora s neplatnými údaji", "Test odstranění autora", "Test vytvoření knihy", "Test vytvoření knihy s neplatným údajem", "Test změny dat knihy", "Test odstranění knihy"
+[18:52:24][NATTCore][INFO] Final score: 0.000000
+[18:52:24][NATTCore][ERROR] Testing done. Leaving status: FAILED

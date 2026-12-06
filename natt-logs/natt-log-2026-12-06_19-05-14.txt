@@ -1,0 +1,478 @@
+[19:05:14][PluginLoader][WARNING] Plugins directory not found.
+[19:05:14][NATTCore][INFO] NATT CORE initialization done
+Version: 1.7.0 
+Configuration path: https://gitlab.com/ap5vs/test-config/soap-web-service-config/-/raw/main/test-config-7.yaml?ref_type=heads
+Configuration loading mode: FROM URL
+[19:05:14][NATTCore][INFO] Working directory path: /home/iva/Desktop/vs_projects/soap-web-service
+[19:05:14][NATTCore][INFO] Start loading of the configuration file ...
+[19:05:15][NetworkIO][INFO] Yaml data has been loaded from network location (https://gitlab.com/ap5vs/test-config/soap-web-service-config/-/raw/main/test-config-7.yaml?ref_type=heads)
+[19:05:15][NATTCore][INFO] Configuration loading done
+[19:05:15][NATTCore][INFO] Start building test structure according to the configuration ...
+[19:05:15][NATTCore][INFO] Test structure ...
+[19:05:15][NATTCore][INFO] Test structure building done
+[19:05:15][NATTCore][INFO] Start test executing ...
+[19:05:15][TestReportGenerator][INFO] Extenet reports generated. Final report will be saved to file: test_report.html
+[19:05:15][NATTCore][INFO] Starts execution on the root keyword  ...
+[19:05:15][MessageBuffer][INFO] Message buffer created for module with name: default
+[19:05:15][ExternalProgramRunner][INFO] (default) Run external app with command: java -jar build/libs/book-web-service-0.1.0.jar
+[19:05:15][ProcessManager][INFO] New PID (13071) added to file
+[19:05:15][WaitUntilKw][INFO] Waiting for action. Actions count: 1, Time out: 40000 ms
+[19:05:18][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: ''
+[19:05:18][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '  .   ____          _            __ _ _'
+[19:05:18][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: ' /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \'
+[19:05:18][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \'
+[19:05:18][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: ' \\/  ___)| |_)| | | | | || (_| |  ) ) ) )'
+[19:05:18][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '  '  |____| .__|_| |_|_| |_\__, | / / / /'
+[19:05:18][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: ' =========|_|==============|___/=/_/_/_/'
+[19:05:18][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: ' :: Spring Boot ::                (v3.2.0)'
+[19:05:18][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: ''
+[19:05:18][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-06T19:05:18.346+01:00  INFO 13071 --- [book-web-service] [           main] u.f.s.SOAPBookServiceApplication         : Starting SOAPBookServiceApplication v0.0.1-SNAPSHOT using Java 21.0.13.1 with PID 13071 (/home/iva/Desktop/vs_projects/soap-web-service/build/libs/book-web-service-0.1.0.jar started by iva in /home/iva/Desktop/vs_projects/soap-web-service)'
+[19:05:18][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-06T19:05:18.365+01:00  INFO 13071 --- [book-web-service] [           main] u.f.s.SOAPBookServiceApplication         : No active profile set, falling back to 1 default profile: "default"'
+[19:05:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-06T19:05:20.035+01:00  INFO 13071 --- [book-web-service] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.'
+[19:05:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-06T19:05:20.195+01:00  INFO 13071 --- [book-web-service] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 142 ms. Found 2 JPA repository interfaces.'
+[19:05:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-06T19:05:20.851+01:00  WARN 13071 --- [book-web-service] [           main] trationDelegate$BeanPostProcessorChecker : Bean 'webServiceConfig' of type [utb.fai.soapservice.WebServiceConfig$$SpringCGLIB$$0] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected into a currently created BeanPostProcessor [annotationActionEndpointMapping]? Check the corresponding BeanPostProcessor declaration and its dependencies.'
+[19:05:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-06T19:05:20.853+01:00  WARN 13071 --- [book-web-service] [           main] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.ws.config.annotation.DelegatingWsConfiguration' of type [org.springframework.ws.config.annotation.DelegatingWsConfiguration$$SpringCGLIB$$0] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). The currently created BeanPostProcessor [annotationActionEndpointMapping] is declared through a non-static factory method on that class; consider declaring it as static instead.'
+[19:05:20][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-06T19:05:20.916+01:00  INFO 13071 --- [book-web-service] [           main] .w.s.a.s.AnnotationActionEndpointMapping : Supporting [WS-Addressing August 2004, WS-Addressing 1.0]'
+[19:05:21][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-06T19:05:21.478+01:00  INFO 13071 --- [book-web-service] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)'
+[19:05:21][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-06T19:05:21.496+01:00  INFO 13071 --- [book-web-service] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]'
+[19:05:21][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-06T19:05:21.497+01:00  INFO 13071 --- [book-web-service] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.16]'
+[19:05:21][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-06T19:05:21.584+01:00  INFO 13071 --- [book-web-service] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext'
+[19:05:21][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-06T19:05:21.586+01:00  INFO 13071 --- [book-web-service] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 3034 ms'
+[19:05:21][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-06T19:05:21.894+01:00  INFO 13071 --- [book-web-service] [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]'
+[19:05:22][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-06T19:05:22.007+01:00  INFO 13071 --- [book-web-service] [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.3.1.Final'
+[19:05:22][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-06T19:05:22.092+01:00  INFO 13071 --- [book-web-service] [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled'
+[19:05:22][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-06T19:05:22.514+01:00  INFO 13071 --- [book-web-service] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer'
+[19:05:22][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-06T19:05:22.577+01:00  INFO 13071 --- [book-web-service] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...'
+[19:05:22][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-06T19:05:22.944+01:00  INFO 13071 --- [book-web-service] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:bookdb user=SA'
+[19:05:22][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-06T19:05:22.948+01:00  INFO 13071 --- [book-web-service] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.'
+[19:05:23][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-06T19:05:23.017+01:00  WARN 13071 --- [book-web-service] [           main] org.hibernate.orm.deprecation            : HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)'
+[19:05:23][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-06T19:05:23.336+01:00 ERROR 13071 --- [book-web-service] [           main] j.LocalContainerEntityManagerFactoryBean : Failed to initialize JPA EntityManagerFactory: Association 'utb.fai.soapservice.Model.BookPersistent.author' targets an unknown entity named 'utb.fai.soapservice.Model.AuthorPersistent''
+[19:05:23][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-06T19:05:23.338+01:00  WARN 13071 --- [book-web-service] [           main] ConfigServletWebServerApplicationContext : Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'entityManagerFactory' defined in class path resource [org/springframework/boot/autoconfigure/orm/jpa/HibernateJpaConfiguration.class]: Association 'utb.fai.soapservice.Model.BookPersistent.author' targets an unknown entity named 'utb.fai.soapservice.Model.AuthorPersistent''
+[19:05:23][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-06T19:05:23.338+01:00  INFO 13071 --- [book-web-service] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...'
+[19:05:23][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-06T19:05:23.342+01:00  INFO 13071 --- [book-web-service] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.'
+[19:05:23][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-06T19:05:23.347+01:00  INFO 13071 --- [book-web-service] [           main] o.apache.catalina.core.StandardService   : Stopping service [Tomcat]'
+[19:05:23][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-06T19:05:23.372+01:00  INFO 13071 --- [book-web-service] [           main] .s.b.a.l.ConditionEvaluationReportLogger : '
+[19:05:23][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: ''
+[19:05:23][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: 'Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.'
+[19:05:23][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-06T19:05:23.414+01:00 ERROR 13071 --- [book-web-service] [           main] o.s.boot.SpringApplication               : Application run failed'
+[19:05:23][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: ''
+[19:05:23][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: 'org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'entityManagerFactory' defined in class path resource [org/springframework/boot/autoconfigure/orm/jpa/HibernateJpaConfiguration.class]: Association 'utb.fai.soapservice.Model.BookPersistent.author' targets an unknown entity named 'utb.fai.soapservice.Model.AuthorPersistent''
+[19:05:23][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.initializeBean(AbstractAutowireCapableBeanFactory.java:1775) ~[spring-beans-6.1.1.jar!/:6.1.1]'
+[19:05:23][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:601) ~[spring-beans-6.1.1.jar!/:6.1.1]'
+[19:05:23][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:523) ~[spring-beans-6.1.1.jar!/:6.1.1]'
+[19:05:23][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:325) ~[spring-beans-6.1.1.jar!/:6.1.1]'
+[19:05:23][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:234) ~[spring-beans-6.1.1.jar!/:6.1.1]'
+[19:05:23][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:323) ~[spring-beans-6.1.1.jar!/:6.1.1]'
+[19:05:23][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:199) ~[spring-beans-6.1.1.jar!/:6.1.1]'
+[19:05:23][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.context.support.AbstractApplicationContext.getBean(AbstractApplicationContext.java:1173) ~[spring-context-6.1.1.jar!/:6.1.1]'
+[19:05:23][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.context.support.AbstractApplicationContext.finishBeanFactoryInitialization(AbstractApplicationContext.java:936) ~[spring-context-6.1.1.jar!/:6.1.1]'
+[19:05:23][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:616) ~[spring-context-6.1.1.jar!/:6.1.1]'
+[19:05:23][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:146) ~[spring-boot-3.2.0.jar!/:3.2.0]'
+[19:05:23][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:753) ~[spring-boot-3.2.0.jar!/:3.2.0]'
+[19:05:23][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:455) ~[spring-boot-3.2.0.jar!/:3.2.0]'
+[19:05:23][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.boot.SpringApplication.run(SpringApplication.java:323) ~[spring-boot-3.2.0.jar!/:3.2.0]'
+[19:05:23][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1342) ~[spring-boot-3.2.0.jar!/:3.2.0]'
+[19:05:23][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1331) ~[spring-boot-3.2.0.jar!/:3.2.0]'
+[19:05:23][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at utb.fai.soapservice.SOAPBookServiceApplication.main(SOAPBookServiceApplication.java:10) ~[!/:0.0.1-SNAPSHOT]'
+[19:05:23][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[na:na]'
+[19:05:23][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[na:na]'
+[19:05:23][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.boot.loader.launch.Launcher.launch(Launcher.java:91) ~[book-web-service-0.1.0.jar:0.0.1-SNAPSHOT]'
+[19:05:23][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.boot.loader.launch.Launcher.launch(Launcher.java:53) ~[book-web-service-0.1.0.jar:0.0.1-SNAPSHOT]'
+[19:05:23][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.boot.loader.launch.JarLauncher.main(JarLauncher.java:58) ~[book-web-service-0.1.0.jar:0.0.1-SNAPSHOT]'
+[19:05:23][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: 'Caused by: org.hibernate.AnnotationException: Association 'utb.fai.soapservice.Model.BookPersistent.author' targets an unknown entity named 'utb.fai.soapservice.Model.AuthorPersistent''
+[19:05:23][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.hibernate.boot.model.internal.ToOneFkSecondPass.doSecondPass(ToOneFkSecondPass.java:104) ~[hibernate-core-6.3.1.Final.jar!/:6.3.1.Final]'
+[19:05:23][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.hibernate.boot.internal.InFlightMetadataCollectorImpl.processEndOfQueue(InFlightMetadataCollectorImpl.java:1910) ~[hibernate-core-6.3.1.Final.jar!/:6.3.1.Final]'
+[19:05:23][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.hibernate.boot.internal.InFlightMetadataCollectorImpl.processFkSecondPassesInOrder(InFlightMetadataCollectorImpl.java:1859) ~[hibernate-core-6.3.1.Final.jar!/:6.3.1.Final]'
+[19:05:23][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.hibernate.boot.internal.InFlightMetadataCollectorImpl.processSecondPasses(InFlightMetadataCollectorImpl.java:1768) ~[hibernate-core-6.3.1.Final.jar!/:6.3.1.Final]'
+[19:05:23][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.hibernate.boot.model.process.spi.MetadataBuildingProcess.complete(MetadataBuildingProcess.java:331) ~[hibernate-core-6.3.1.Final.jar!/:6.3.1.Final]'
+[19:05:23][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.hibernate.jpa.boot.internal.EntityManagerFactoryBuilderImpl.metadata(EntityManagerFactoryBuilderImpl.java:1432) ~[hibernate-core-6.3.1.Final.jar!/:6.3.1.Final]'
+[19:05:23][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.hibernate.jpa.boot.internal.EntityManagerFactoryBuilderImpl.build(EntityManagerFactoryBuilderImpl.java:1503) ~[hibernate-core-6.3.1.Final.jar!/:6.3.1.Final]'
+[19:05:23][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.orm.jpa.vendor.SpringHibernateJpaPersistenceProvider.createContainerEntityManagerFactory(SpringHibernateJpaPersistenceProvider.java:75) ~[spring-orm-6.1.1.jar!/:6.1.1]'
+[19:05:23][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean.createNativeEntityManagerFactory(LocalContainerEntityManagerFactoryBean.java:376) ~[spring-orm-6.1.1.jar!/:6.1.1]'
+[19:05:23][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.buildNativeEntityManagerFactory(AbstractEntityManagerFactoryBean.java:409) ~[spring-orm-6.1.1.jar!/:6.1.1]'
+[19:05:23][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.afterPropertiesSet(AbstractEntityManagerFactoryBean.java:396) ~[spring-orm-6.1.1.jar!/:6.1.1]'
+[19:05:23][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean.afterPropertiesSet(LocalContainerEntityManagerFactoryBean.java:352) ~[spring-orm-6.1.1.jar!/:6.1.1]'
+[19:05:23][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.invokeInitMethods(AbstractAutowireCapableBeanFactory.java:1822) ~[spring-beans-6.1.1.jar!/:6.1.1]'
+[19:05:23][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.initializeBean(AbstractAutowireCapableBeanFactory.java:1771) ~[spring-beans-6.1.1.jar!/:6.1.1]'
+[19:05:23][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	... 21 common frames omitted'
+[19:05:23][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: ''
+[19:05:23][ProcessManager][INFO] PID (13071) removed from file
+[19:05:23][ExternalProgramRunner][WARNING] (default) External application ends with error: 1
+[19:05:55][WaitUntilKw][WARNING] Timeout.. Action was not invoked!
+[19:05:56][MessageBuffer][INFO] Message buffer created for module with name: soap-tester
+[19:05:56][LocalHostIO][INFO] Text has been loaded from file (request/request_get_author.xml)
+[19:05:56][NATTContext][INFO] Data has been stored in to the variable 'tmp-get-author'. Data value: <soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+   xmlns:lib="http://example.com/book-web-service">
+   <soapenv:Header />
+   <soapenv:Body>
+      <lib:getAuthorRequest>
+         <lib:authorId>TMP_ID</lib:authorId>
+      </lib:getAuthorRequest>
+   </soapenv:Body>
+</soapenv:Envelope>
+
+[19:05:56][LocalHostIO][INFO] Text has been loaded from file (request/request_create_author.xml)
+[19:05:56][NATTContext][INFO] Data has been stored in to the variable 'tmp-create-author'. Data value: <soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+   xmlns:lib="http://example.com/book-web-service">
+   <soapenv:Header />
+   <soapenv:Body>
+      <lib:createAuthorRequest>
+         <lib:author>
+            <lib:id>TMP_ID</lib:id>
+            <lib:name>TMP_NAME</lib:name>
+            <lib:surname>TMP_SURNAME</lib:surname>
+         </lib:author>
+      </lib:createAuthorRequest>
+   </soapenv:Body>
+</soapenv:Envelope>
+
+[19:05:56][LocalHostIO][INFO] Text has been loaded from file (request/request_delete_author.xml)
+[19:05:56][NATTContext][INFO] Data has been stored in to the variable 'tmp-delete-author'. Data value: <soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+   xmlns:lib="http://example.com/book-web-service">
+   <soapenv:Header />
+   <soapenv:Body>
+      <lib:deleteAuthorRequest>
+         <lib:authorId>TMP_ID</lib:authorId>
+      </lib:deleteAuthorRequest>
+   </soapenv:Body>
+</soapenv:Envelope>
+
+[19:05:56][LocalHostIO][INFO] Text has been loaded from file (request/request_get_book.xml)
+[19:05:56][NATTContext][INFO] Data has been stored in to the variable 'tmp-get-book'. Data value: <soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+   xmlns:lib="http://example.com/book-web-service">
+   <soapenv:Header />
+   <soapenv:Body>
+      <lib:getBookRequest>
+         <lib:bookId>TMP_ID</lib:bookId>
+      </lib:getBookRequest>
+   </soapenv:Body>
+</soapenv:Envelope>
+
+[19:05:56][LocalHostIO][INFO] Text has been loaded from file (request/request_create_book.xml)
+[19:05:56][NATTContext][INFO] Data has been stored in to the variable 'tmp-create-book'. Data value: <soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+   xmlns:lib="http://example.com/book-web-service">
+   <soapenv:Header />
+   <soapenv:Body>
+      <lib:createBookRequest>
+         <lib:book>
+            <lib:id>TMP_ID</lib:id>
+            <lib:title>TMP_TITLE</lib:title>
+            <lib:authorID>TMP_AUTHOR_ID</lib:authorID>
+         </lib:book>
+      </lib:createBookRequest>
+   </soapenv:Body>
+</soapenv:Envelope>
+
+[19:05:56][LocalHostIO][INFO] Text has been loaded from file (request/request_update_book.xml)
+[19:05:56][NATTContext][INFO] Data has been stored in to the variable 'tmp-update-book'. Data value: <soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+   xmlns:lib="http://example.com/book-web-service">
+   <soapenv:Header />
+   <soapenv:Body>
+      <lib:updateBookRequest>
+         <lib:bookId>TMP_ID</lib:bookId>
+         <lib:book>
+            <lib:id>TMP_ID</lib:id>
+            <lib:title>TMP_TITLE</lib:title>
+            <lib:authorID>TMP_AUTHOR_ID</lib:authorID>
+         </lib:book>
+      </lib:updateBookRequest>
+   </soapenv:Body>
+</soapenv:Envelope>
+
+[19:05:56][LocalHostIO][INFO] Text has been loaded from file (request/request_delete_book.xml)
+[19:05:56][NATTContext][INFO] Data has been stored in to the variable 'tmp-delete-book'. Data value: <soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+   xmlns:lib="http://example.com/book-web-service">
+   <soapenv:Header />
+   <soapenv:Body>
+      <lib:deleteBookRequest>
+         <lib:bookId>TMP_ID</lib:bookId>
+      </lib:deleteBookRequest>
+   </soapenv:Body>
+</soapenv:Envelope>
+
+[19:05:56][TestSuiteKw][INFO] Test case 'Test vytvoření autora' starts executing now
+[19:05:56][NATTContext][INFO] Data has been stored in to the variable 'request'. Data value: <soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+   xmlns:lib="http://example.com/book-web-service">
+   <soapenv:Header />
+   <soapenv:Body>
+      <lib:createAuthorRequest>
+         <lib:author>
+            <lib:id>0</lib:id>
+            <lib:name>George</lib:name>
+            <lib:surname>Orwell</lib:surname>
+         </lib:author>
+      </lib:createAuthorRequest>
+   </soapenv:Body>
+</soapenv:Envelope>
+
+[19:05:56][SOAPTester][INFO] (soap-tester) Sending a request on URL: http://localhost:8080/ws
+[19:05:56][SOAPTester][WARNING] (soap-tester) Failed to send request: Connect to localhost:8080 [localhost/127.0.0.1] failed: Connection refused (connect failed)
+[19:05:56][NATTContext][INFO] Data has been stored in to the variable 'id'. Data value: 
+[19:05:56][NATTContext][INFO] Data has been stored in to the variable 'request'. Data value: <soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+   xmlns:lib="http://example.com/book-web-service">
+   <soapenv:Header />
+   <soapenv:Body>
+      <lib:getAuthorRequest>
+         <lib:authorId></lib:authorId>
+      </lib:getAuthorRequest>
+   </soapenv:Body>
+</soapenv:Envelope>
+
+[19:05:56][SOAPTester][INFO] (soap-tester) Sending a request on URL: http://localhost:8080/ws
+[19:05:56][SOAPTester][WARNING] (soap-tester) Failed to send request: Connect to localhost:8080 [localhost/127.0.0.1] failed: Connection refused (connect failed)
+[19:05:56][AssertJsonKw][WARNING] Assertion failed. Variable 'soap-tester-last-msg' not found!
+[19:05:56][TestSuiteKw][ERROR] Test suite 'Testování správy autorů' - Test case 'Test vytvoření autora' failed
+[19:05:56][MessageBuffer][INFO] Message buffer cleared
+[19:05:57][TestSuiteKw][INFO] Test case 'Test vytvoření autora s neplatnými údaji' starts executing now
+[19:05:57][NATTContext][INFO] Data has been stored in to the variable 'request'. Data value: <soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+   xmlns:lib="http://example.com/book-web-service">
+   <soapenv:Header />
+   <soapenv:Body>
+      <lib:createAuthorRequest>
+         <lib:author>
+            <lib:id>0</lib:id>
+            <lib:name>Invalid name</lib:name>
+            <lib:surname>Surname</lib:surname>
+         </lib:author>
+      </lib:createAuthorRequest>
+   </soapenv:Body>
+</soapenv:Envelope>
+
+[19:05:57][SOAPTester][INFO] (soap-tester) Sending a request on URL: http://localhost:8080/ws
+[19:05:57][SOAPTester][WARNING] (soap-tester) Failed to send request: Connect to localhost:8080 [localhost/127.0.0.1] failed: Connection refused (connect failed)
+[19:05:57][AssertEqualsKw][WARNING] Assertion failed. Variable 'soap-tester-last-msg' not found!
+[19:05:57][TestSuiteKw][ERROR] Test suite 'Testování správy autorů' - Test case 'Test vytvoření autora s neplatnými údaji' failed
+[19:05:57][MessageBuffer][INFO] Message buffer cleared
+[19:05:57][TestSuiteKw][INFO] Test case 'Test odstranění autora' starts executing now
+[19:05:57][NATTContext][INFO] Data has been stored in to the variable 'request'. Data value: <soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+   xmlns:lib="http://example.com/book-web-service">
+   <soapenv:Header />
+   <soapenv:Body>
+      <lib:createAuthorRequest>
+         <lib:author>
+            <lib:id>0</lib:id>
+            <lib:name>Ernest</lib:name>
+            <lib:surname>Hemingway</lib:surname>
+         </lib:author>
+      </lib:createAuthorRequest>
+   </soapenv:Body>
+</soapenv:Envelope>
+
+[19:05:57][SOAPTester][INFO] (soap-tester) Sending a request on URL: http://localhost:8080/ws
+[19:05:57][SOAPTester][WARNING] (soap-tester) Failed to send request: Connect to localhost:8080 [localhost/127.0.0.1] failed: Connection refused (connect failed)
+[19:05:57][NATTContext][INFO] Data has been stored in to the variable 'id'. Data value: 
+[19:05:57][NATTContext][INFO] Data has been stored in to the variable 'request'. Data value: <soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+   xmlns:lib="http://example.com/book-web-service">
+   <soapenv:Header />
+   <soapenv:Body>
+      <lib:deleteAuthorRequest>
+         <lib:authorId></lib:authorId>
+      </lib:deleteAuthorRequest>
+   </soapenv:Body>
+</soapenv:Envelope>
+
+[19:05:57][SOAPTester][INFO] (soap-tester) Sending a request on URL: http://localhost:8080/ws
+[19:05:57][SOAPTester][WARNING] (soap-tester) Failed to send request: Connect to localhost:8080 [localhost/127.0.0.1] failed: Connection refused (connect failed)
+[19:05:57][NATTContext][INFO] Data has been stored in to the variable 'request'. Data value: <soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+   xmlns:lib="http://example.com/book-web-service">
+   <soapenv:Header />
+   <soapenv:Body>
+      <lib:getAuthorRequest>
+         <lib:authorId></lib:authorId>
+      </lib:getAuthorRequest>
+   </soapenv:Body>
+</soapenv:Envelope>
+
+[19:05:57][SOAPTester][INFO] (soap-tester) Sending a request on URL: http://localhost:8080/ws
+[19:05:57][SOAPTester][WARNING] (soap-tester) Failed to send request: Connect to localhost:8080 [localhost/127.0.0.1] failed: Connection refused (connect failed)
+[19:05:57][AssertEqualsKw][WARNING] Assertion failed. Variable 'soap-tester-last-msg' not found!
+[19:05:57][TestSuiteKw][ERROR] Test suite 'Testování správy autorů' - Test case 'Test odstranění autora' failed
+[19:05:58][MessageBuffer][INFO] Message buffer cleared
+[19:05:58][MessageBuffer][INFO] Message buffer cleared
+[19:05:58][NATTContext][INFO] Data has been stored in to the variable 'request'. Data value: <soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+   xmlns:lib="http://example.com/book-web-service">
+   <soapenv:Header />
+   <soapenv:Body>
+      <lib:createAuthorRequest>
+         <lib:author>
+            <lib:id>0</lib:id>
+            <lib:name>George</lib:name>
+            <lib:surname>Orwell</lib:surname>
+         </lib:author>
+      </lib:createAuthorRequest>
+   </soapenv:Body>
+</soapenv:Envelope>
+
+[19:05:58][SOAPTester][INFO] (soap-tester) Sending a request on URL: http://localhost:8080/ws
+[19:05:58][SOAPTester][WARNING] (soap-tester) Failed to send request: Connect to localhost:8080 [localhost/127.0.0.1] failed: Connection refused (connect failed)
+[19:05:58][NATTContext][INFO] Data has been stored in to the variable 'id-author'. Data value: 
+[19:05:58][TestSuiteKw][INFO] Test case 'Test vytvoření knihy' starts executing now
+[19:05:58][NATTContext][INFO] Data has been stored in to the variable 'request'. Data value: <soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+   xmlns:lib="http://example.com/book-web-service">
+   <soapenv:Header />
+   <soapenv:Body>
+      <lib:createBookRequest>
+         <lib:book>
+            <lib:id>0</lib:id>
+            <lib:title>Animal Farm</lib:title>
+            <lib:authorID></lib:authorID>
+         </lib:book>
+      </lib:createBookRequest>
+   </soapenv:Body>
+</soapenv:Envelope>
+
+[19:05:58][SOAPTester][INFO] (soap-tester) Sending a request on URL: http://localhost:8080/ws
+[19:05:58][SOAPTester][WARNING] (soap-tester) Failed to send request: Connect to localhost:8080 [localhost/127.0.0.1] failed: Connection refused (connect failed)
+[19:05:58][NATTContext][INFO] Data has been stored in to the variable 'id-book'. Data value: 
+[19:05:58][NATTContext][INFO] Data has been stored in to the variable 'request'. Data value: <soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+   xmlns:lib="http://example.com/book-web-service">
+   <soapenv:Header />
+   <soapenv:Body>
+      <lib:getBookRequest>
+         <lib:bookId></lib:bookId>
+      </lib:getBookRequest>
+   </soapenv:Body>
+</soapenv:Envelope>
+
+[19:05:58][SOAPTester][INFO] (soap-tester) Sending a request on URL: http://localhost:8080/ws
+[19:05:58][SOAPTester][WARNING] (soap-tester) Failed to send request: Connect to localhost:8080 [localhost/127.0.0.1] failed: Connection refused (connect failed)
+[19:05:58][AssertJsonKw][WARNING] Assertion failed. Variable 'soap-tester-last-msg' not found!
+[19:05:58][TestSuiteKw][ERROR] Test suite 'Testování správy knih' - Test case 'Test vytvoření knihy' failed
+[19:05:58][MessageBuffer][INFO] Message buffer cleared
+[19:05:59][TestSuiteKw][INFO] Test case 'Test vytvoření knihy s neplatným údajem' starts executing now
+[19:05:59][NATTContext][INFO] Data has been stored in to the variable 'request'. Data value: <soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+   xmlns:lib="http://example.com/book-web-service">
+   <soapenv:Header />
+   <soapenv:Body>
+      <lib:createBookRequest>
+         <lib:book>
+            <lib:id>0</lib:id>
+            <lib:title></lib:title>
+            <lib:authorID></lib:authorID>
+         </lib:book>
+      </lib:createBookRequest>
+   </soapenv:Body>
+</soapenv:Envelope>
+
+[19:05:59][SOAPTester][INFO] (soap-tester) Sending a request on URL: http://localhost:8080/ws
+[19:05:59][SOAPTester][WARNING] (soap-tester) Failed to send request: Connect to localhost:8080 [localhost/127.0.0.1] failed: Connection refused (connect failed)
+[19:05:59][AssertEqualsKw][WARNING] Assertion failed. Variable 'soap-tester-last-msg' not found!
+[19:05:59][TestSuiteKw][ERROR] Test suite 'Testování správy knih' - Test case 'Test vytvoření knihy s neplatným údajem' failed
+[19:05:59][MessageBuffer][INFO] Message buffer cleared
+[19:06:00][TestSuiteKw][INFO] Test case 'Test změny dat knihy' starts executing now
+[19:06:00][NATTContext][INFO] Data has been stored in to the variable 'request'. Data value: <soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+   xmlns:lib="http://example.com/book-web-service">
+   <soapenv:Header />
+   <soapenv:Body>
+      <lib:createBookRequest>
+         <lib:book>
+            <lib:id>0</lib:id>
+            <lib:title>1984</lib:title>
+            <lib:authorID></lib:authorID>
+         </lib:book>
+      </lib:createBookRequest>
+   </soapenv:Body>
+</soapenv:Envelope>
+
+[19:06:00][SOAPTester][INFO] (soap-tester) Sending a request on URL: http://localhost:8080/ws
+[19:06:00][SOAPTester][WARNING] (soap-tester) Failed to send request: Connect to localhost:8080 [localhost/127.0.0.1] failed: Connection refused (connect failed)
+[19:06:00][NATTContext][INFO] Data has been stored in to the variable 'id-book'. Data value: 
+[19:06:00][NATTContext][INFO] Data has been stored in to the variable 'request'. Data value: <soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+   xmlns:lib="http://example.com/book-web-service">
+   <soapenv:Header />
+   <soapenv:Body>
+      <lib:updateBookRequest>
+         <lib:bookId></lib:bookId>
+         <lib:book>
+            <lib:id></lib:id>
+            <lib:title>The Road to Wigan Pier</lib:title>
+            <lib:authorID></lib:authorID>
+         </lib:book>
+      </lib:updateBookRequest>
+   </soapenv:Body>
+</soapenv:Envelope>
+
+[19:06:00][SOAPTester][INFO] (soap-tester) Sending a request on URL: http://localhost:8080/ws
+[19:06:00][SOAPTester][WARNING] (soap-tester) Failed to send request: Connect to localhost:8080 [localhost/127.0.0.1] failed: Connection refused (connect failed)
+[19:06:00][NATTContext][INFO] Data has been stored in to the variable 'request'. Data value: <soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+   xmlns:lib="http://example.com/book-web-service">
+   <soapenv:Header />
+   <soapenv:Body>
+      <lib:getBookRequest>
+         <lib:bookId></lib:bookId>
+      </lib:getBookRequest>
+   </soapenv:Body>
+</soapenv:Envelope>
+
+[19:06:00][SOAPTester][INFO] (soap-tester) Sending a request on URL: http://localhost:8080/ws
+[19:06:00][SOAPTester][WARNING] (soap-tester) Failed to send request: Connect to localhost:8080 [localhost/127.0.0.1] failed: Connection refused (connect failed)
+[19:06:00][AssertJsonKw][WARNING] Assertion failed. Variable 'soap-tester-last-msg' not found!
+[19:06:00][TestSuiteKw][ERROR] Test suite 'Testování správy knih' - Test case 'Test změny dat knihy' failed
+[19:06:00][MessageBuffer][INFO] Message buffer cleared
+[19:06:00][TestSuiteKw][INFO] Test case 'Test odstranění knihy' starts executing now
+[19:06:00][NATTContext][INFO] Data has been stored in to the variable 'request'. Data value: <soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+   xmlns:lib="http://example.com/book-web-service">
+   <soapenv:Header />
+   <soapenv:Body>
+      <lib:createBookRequest>
+         <lib:book>
+            <lib:id>0</lib:id>
+            <lib:title>Down and Out in Paris and London</lib:title>
+            <lib:authorID></lib:authorID>
+         </lib:book>
+      </lib:createBookRequest>
+   </soapenv:Body>
+</soapenv:Envelope>
+
+[19:06:00][SOAPTester][INFO] (soap-tester) Sending a request on URL: http://localhost:8080/ws
+[19:06:00][SOAPTester][WARNING] (soap-tester) Failed to send request: Connect to localhost:8080 [localhost/127.0.0.1] failed: Connection refused (connect failed)
+[19:06:00][NATTContext][INFO] Data has been stored in to the variable 'id-book'. Data value: 
+[19:06:00][NATTContext][INFO] Data has been stored in to the variable 'request'. Data value: <soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+   xmlns:lib="http://example.com/book-web-service">
+   <soapenv:Header />
+   <soapenv:Body>
+      <lib:getBookRequest>
+         <lib:bookId></lib:bookId>
+      </lib:getBookRequest>
+   </soapenv:Body>
+</soapenv:Envelope>
+
+[19:06:00][SOAPTester][INFO] (soap-tester) Sending a request on URL: http://localhost:8080/ws
+[19:06:00][SOAPTester][WARNING] (soap-tester) Failed to send request: Connect to localhost:8080 [localhost/127.0.0.1] failed: Connection refused (connect failed)
+[19:06:00][AssertJsonKw][WARNING] Assertion failed. Variable 'soap-tester-last-msg' not found!
+[19:06:00][NATTContext][INFO] Data has been stored in to the variable 'request'. Data value: <soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+   xmlns:lib="http://example.com/book-web-service">
+   <soapenv:Header />
+   <soapenv:Body>
+      <lib:deleteBookRequest>
+         <lib:bookId></lib:bookId>
+      </lib:deleteBookRequest>
+   </soapenv:Body>
+</soapenv:Envelope>
+
+[19:06:00][SOAPTester][INFO] (soap-tester) Sending a request on URL: http://localhost:8080/ws
+[19:06:00][SOAPTester][WARNING] (soap-tester) Failed to send request: Connect to localhost:8080 [localhost/127.0.0.1] failed: Connection refused (connect failed)
+[19:06:00][NATTContext][INFO] Data has been stored in to the variable 'request'. Data value: <soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+   xmlns:lib="http://example.com/book-web-service">
+   <soapenv:Header />
+   <soapenv:Body>
+      <lib:getBookRequest>
+         <lib:bookId></lib:bookId>
+      </lib:getBookRequest>
+   </soapenv:Body>
+</soapenv:Envelope>
+
+[19:06:00][SOAPTester][INFO] (soap-tester) Sending a request on URL: http://localhost:8080/ws
+[19:06:00][SOAPTester][WARNING] (soap-tester) Failed to send request: Connect to localhost:8080 [localhost/127.0.0.1] failed: Connection refused (connect failed)
+[19:06:00][AssertEqualsKw][WARNING] Assertion failed. Variable 'soap-tester-last-msg' not found!
+[19:06:00][TestSuiteKw][ERROR] Test suite 'Testování správy knih' - Test case 'Test odstranění knihy' failed
+[19:06:00][MessageBuffer][INFO] Message buffer cleared
+[19:06:01][MessageBuffer][INFO] Message buffer cleared
+[19:06:01][MessageBuffer][INFO] Message buffer cleared
+[19:06:01][SOAPTester][INFO] (soap-tester) SOAP tester [soap-tester] terminated
+[19:06:01][NATTCore][INFO] Test executing finished
+[19:06:01][NATTCore][INFO] Start generating test report
+[19:06:01][TestReportGenerator][INFO] Report saved to file
+[19:06:01][NATTCore][WARNING] Failed test cases: "Test root initialization", "Test suite 'Testování správy knih' initialization", "Test vytvoření autora", "Test vytvoření autora s neplatnými údaji", "Test odstranění autora", "Test vytvoření knihy", "Test vytvoření knihy s neplatným údajem", "Test změny dat knihy", "Test odstranění knihy"
+[19:06:01][NATTCore][INFO] Final score: 0.000000
+[19:06:01][NATTCore][ERROR] Testing done. Leaving status: FAILED
